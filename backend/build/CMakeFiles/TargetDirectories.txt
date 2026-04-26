@@ -1,0 +1,3 @@
+/home/amogh/Cp_project_2/backend/build/CMakeFiles/analyzer.dir
+/home/amogh/Cp_project_2/backend/build/CMakeFiles/edit_cache.dir
+/home/amogh/Cp_project_2/backend/build/CMakeFiles/rebuild_cache.dir
